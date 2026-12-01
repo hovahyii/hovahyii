@@ -23,6 +23,7 @@ import PerplexityStudentDiscountContent from './PerplexityStudentDiscountContent
 import CourseraFreeAICertContent from './CourseraFreeAICertContent';
 import WhatsappMcmcComplaintContent from './WhatsappMcmcComplaintContent';
 import HmsCoreGuideContent from './HmsCoreGuideContent';
+import NvidiaAssociateCertContent from './NvidiaAssociateCertContent';
 
 interface BlogPostClientProps {
   slug: string;
@@ -6276,6 +6277,13 @@ export default function BlogPostClient({ slug, postData }: BlogPostClientProps) 
         ...postData,
         content: (
           <HmsCoreGuideContent />
+        )
+      });
+    } else if (slug === 'free-nvidia-certified-associate-exam-siggraph-asia-2026') {
+      setPost({
+        ...postData,
+        content: (
+          <NvidiaAssociateCertContent />
         )
       });
     }
