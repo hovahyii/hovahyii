@@ -1,3 +1,4 @@
+import NightStarsKashgarContent from './NightStarsKashgarContent';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import BlogPostClient from './BlogPostClient';
@@ -65,5 +66,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     notFound();
   }
   
-  return <BlogPostClient slug={slug} postData={postData} />;
+
+  return (
+    <BlogPostClient slug={slug} postData={postData}>
+      {slug === 'night-stars-kashgar' ? <NightStarsKashgarContent /> : undefined}
+    </BlogPostClient>
+  );
 }
