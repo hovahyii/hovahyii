@@ -403,4 +403,13 @@ export const blogPosts: Record<string, Omit<BlogPost, 'content'>> = {
     ogImage: '/blog/hms-core/hms-core-hero.jpg',
     categories: ['Huawei', 'Android', 'Mobile Development', 'Tutorial'],
   },
+  'free-nvidia-certified-associate-exam-siggraph-asia-2026': {
+    slug: 'free-nvidia-certified-associate-exam-siggraph-asia-2026',
+    title: '🟢 How to Get a Free NVIDIA-Certified Associate Exam (USD 125 → $0) via SIGGRAPH Asia 2026',
+    date: '1 December 2026',
+    author: 'Hovah Yii',
+    description: 'Step-by-step guide to redeeming the 100% off NVIDIA-Certified Associate exam promo code (SIGGASIA26NCA100, worth USD 125) before 7 December 2026. Includes verified Certiverse $0 checkout screenshots, a career-fit ranking of all 5 Associate tracks (NCA-AMAD, NCA-GENL, NCA-ADS, NCA-GENM, NCA-AIIO), and a 2027 AI certification roadmap.',
+    ogImage: '/blog/nvidia-associate-certificate/register-for-exam.PNG',
+    categories: ['AI', 'NVIDIA', 'Freemium', 'Tutorial', 'Career'],
+  },
 };
