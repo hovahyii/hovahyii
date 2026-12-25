@@ -22,6 +22,7 @@ export default function BlogCard({ slug, title, date, description, ogImage, cate
       <div className="relative h-48 w-full overflow-hidden">
         <Image
           src={ogImage}
+          unoptimized={ogImage.startsWith('/blog/ai-tipping-point-2027/')}
           alt={title}
           fill
           sizes="(min-width: 768px) 50vw, 100vw"

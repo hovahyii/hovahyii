@@ -67,7 +67,7 @@ export default function AITippingPoint2027Content() {
 
       <figure className="my-10">
         <a href={muskPost} target="_blank" rel="noopener noreferrer" aria-label="Read Elon Musk’s original post on X">
-          <Image src="/blog/ai-tipping-point-2027/musk-singularity-x.png" alt="Screenshot of Elon Musk’s December 14, 2026 X post saying We are in the Singularity, quoting Peter Diamandis and Marc Porter Magee" width={590} height={386} sizes="(max-width: 896px) calc(100vw - 32px), 864px" priority className="w-full h-auto rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800" />
+          <Image src="/blog/ai-tipping-point-2027/musk-singularity-x.jpg" alt="Screenshot of Elon Musk’s December 14, 2026 X post saying We are in the Singularity, quoting Peter Diamandis and Marc Porter Magee" unoptimized width={590} height={386} sizes="(max-width: 896px) calc(100vw - 32px), 864px" priority className="w-full h-auto rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800" />
         </a>
         <figcaption className="mt-3 text-sm text-slate-500 dark:text-slate-400">Captured directly from <Source href={muskPost}>the original X post</Source> on December 25, 2026. The visible snapshot showed approximately 5.3 million views, 37,000 likes, and 4,100 bookmarks. These are changing engagement counts, not a measure of technical capability.</figcaption>
       </figure>
