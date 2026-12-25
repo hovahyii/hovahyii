@@ -17,6 +17,19 @@ function Heading({ number, children }: { number: string; children: ReactNode }) 
   </h2>;
 }
 
+function Illustration({ file, alt, caption, width, height }: {
+  file: string; alt: string; caption: string; width: number; height: number;
+}) {
+  return (
+    <figure className="my-10">
+      <Image src={`/blog/ai-tipping-point-2027/${file}`} alt={alt} width={width} height={height}
+        unoptimized sizes="(max-width: 896px) calc(100vw - 32px), 864px"
+        className="w-full h-auto rounded-2xl shadow-lg border border-slate-200 dark:border-slate-800" />
+      <figcaption className="mt-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{caption}</figcaption>
+    </figure>
+  );
+}
+
 const milestones = [
   {
     title: 'Agents earn a place in the operating model',
@@ -74,6 +87,7 @@ export default function AITippingPoint2027Content() {
 
       <section className="my-14">
         <Heading number="01">The Curve: From Plausible Answers to Checkable Results</Heading>
+        <Illustration file="The acceleration curve.jpg" alt="A glowing blue curve rising increasingly steeply against a dark grid" caption="The acceleration curve: an illustration of compounding progress, rather than measured benchmark data." width={980} height={653} />
         <p>Mathematics matters because an attractive explanation can still be wrong. A proposed proof has to survive scrutiny. In a formal system, a proof checker can verify that each inference follows the rules; in natural-language mathematics, expert judgment remains essential. We should keep that distinction when discussing a model’s results.</p>
         <p>There is a concrete milestone behind the excitement. Google DeepMind reported that an advanced version of Gemini Deep Think reached gold-medal standard at the 2025 International Mathematical Olympiad, solving five of the six problems and scoring 35 out of 42 points. This was a specific system evaluated on a specific competition, rather than a result that can be assumed for every chatbot. <Source href={mathReport}>DeepMind’s account describes the setup and grading.</Source></p>
         <p>The significance extends beyond the score. When a task has a dependable way to check success, developers can compare approaches and identify failures more clearly. That can make improvement more systematic. It also shifts part of the debate from whether an answer sounds intelligent to whether it meets a stated standard.</p>
@@ -83,6 +97,7 @@ export default function AITippingPoint2027Content() {
 
       <section className="my-14">
         <Heading number="02">The Backend: The Work Beneath the Interface</Heading>
+        <Illustration file="the hidden infrastructure.png" alt="An iceberg revealing server racks, cooling pipes, and power infrastructure beneath the surface" caption="Behind the interface: models depend on data, computing, cooling, and power that users rarely see." width={1672} height={941} />
         <p>The public encounters AI as a box where words go in and answers come out. Organisations have to solve a much larger problem: connect the system to useful information, define what it can do, measure whether it succeeds, and handle the occasions when it fails.</p>
         <p>That work includes data pipelines, retrieval, tool access, permissions, evaluation, monitoring, and the redesign of business processes. A model that drafts a response is one component. A service that reliably completes the right task for the right customer is an operating system of people, software, and controls.</p>
         <p>Costs need the same treatment. A lower price per token is useful, but the business cares about the cost of an accepted outcome. Retries, tool calls, human review, and repairs can change the calculation. A cheap answer can become expensive if someone must spend an hour checking it.</p>
@@ -99,6 +114,7 @@ export default function AITippingPoint2027Content() {
 
       <section className="my-14">
         <Heading number="04">A Tipping Point Is a Change in the System</Heading>
+        <Illustration file="The feedback loop.jpg" alt="A diagram linking Generate, Verify, and Refine in a repeating feedback loop" caption="Generate, verify, refine: feedback becomes useful when results are checked. The score shown is illustrative." width={1536} height={1024} />
         <p>In this essay, I use “tipping point” to mean a change in how work is organised and improved. The claim is stronger than “the next model will be better.” It suggests that better tools alter the process that produces the tools themselves.</p>
         <div className="grid gap-4 my-8 md:grid-cols-3">
           {[
@@ -139,6 +155,7 @@ export default function AITippingPoint2027Content() {
 
       <section className="my-14">
         <Heading number="06">Where Do People Stand?</Heading>
+        <Illustration file="Human accountability.jpg" alt="A person in a hard hat overseeing a power substation and data centre at sunset" caption="Human accountability: someone must oversee the systems, decide what to trust, and take responsibility for the outcome." width={1200} height={675} />
         <p>If producing an answer becomes easier, choosing a worthwhile question becomes more consequential. So does recognising an answer that is incomplete, inappropriate, or wrong.</p>
         <p>The practical human responsibilities are familiar: understand the problem, decide what matters, and stand behind the result. AI makes those responsibilities more visible because it can generate so much material between an instruction and an outcome.</p>
         <p>For a team, that means deciding which tasks to delegate, what evidence counts as success, and when a person must take over. It means someone owns the consequences even when a model supplied the words or took the intermediate steps.</p>
