@@ -1,3 +1,4 @@
+import AITippingPoint2027Content from './AITippingPoint2027Content';
 import NightStarsKashgarContent from './NightStarsKashgarContent';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -69,7 +70,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
   return (
     <BlogPostClient slug={slug} postData={postData}>
-      {slug === 'night-stars-kashgar' ? <NightStarsKashgarContent /> : undefined}
+      {slug === 'night-stars-kashgar' ? <NightStarsKashgarContent /> :
+        slug === 'ai-tipping-point-2027' ? <AITippingPoint2027Content /> : undefined}
     </BlogPostClient>
   );
 }

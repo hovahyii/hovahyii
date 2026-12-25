@@ -12,6 +12,15 @@ export interface BlogPost {
 
 // This is a map of all blog posts
 export const blogPosts: Record<string, Omit<BlogPost, 'content'>> = {
+  'ai-tipping-point-2027': {
+    slug: 'ai-tipping-point-2027',
+    title: 'At the Tipping Point: 2027 and the Future of AI',
+    date: '25 December 2026',
+    author: 'Hovah Yii',
+    description: 'Elon Musk says we are in the Singularity. A closer look at the mathematics, infrastructure, feedback loops, and four observable milestones that could define AI in 2027.',
+    ogImage: '/blog/ai-tipping-point-2027/musk-singularity-x.png',
+    categories: ['AI', 'Analysis', 'Agents', 'Technology'],
+  },
   'how-to-get-free-cursor-using-student-email': {
     slug: 'how-to-get-free-cursor-using-student-email',
     title: 'How to Get Cursor Premium for Free as a Student for 1 Year',
