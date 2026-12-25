@@ -14,10 +14,10 @@ export interface BlogPost {
 export const blogPosts: Record<string, Omit<BlogPost, 'content'>> = {
   'ai-tipping-point-2027': {
     slug: 'ai-tipping-point-2027',
-    title: 'At the Tipping Point: 2027 and the Future of AI',
+    title: '2027: Are We Approaching the AI Tipping Point?',
     date: '25 December 2026',
     author: 'Hovah Yii',
-    description: 'Elon Musk says we are in the Singularity. A closer look at the mathematics, infrastructure, feedback loops, and four observable milestones that could define AI in 2027.',
+    description: 'Beyond the singularity hype: a practical look at AI that gets work done, the machinery behind it, and four things I’m watching in 2027.',
     ogImage: '/blog/ai-tipping-point-2027/musk-singularity-x.jpg',
     categories: ['AI', 'Analysis', 'Agents', 'Technology'],
   },
